@@ -76,6 +76,7 @@ export default function Sankey() {
   }
 
   sankey.update = function(graph) {
+    reorderLinks(graph.nodes);
     computeLinkBreadths(graph);
     return graph;
   };
